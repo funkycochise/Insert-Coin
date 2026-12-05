@@ -45,6 +45,7 @@ if  [ "$resh" == "1" ] || [ "$resv" == "1" ]; then
    add "$dir" "H" "Marble Madness II (prototype).mra" "_Marble Madness II"
    add "$dir" "H" "Missile Command (rev 3).mra" "_Missile_Command" "" "ACT"
    add "$dir" "H" "Pit Fighter (rev 9).mra" "_Pit Fighter" "" "VSF"
+   add "$dir" "H" "Race Drivin' (Cockpit, rev 5).mra" "_Race Drivin'" "" "RAC"
    add "$dir" "H" "Rampart.mra" "_Rampart" "" ""
    add "$dir" "H" "Red Baron.mra" "_Red Baron"
    add "$dir" "H" "Return of the Jedi.mra" "_Return of the Jedi" "" "STG"

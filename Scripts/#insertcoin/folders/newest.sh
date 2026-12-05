@@ -64,6 +64,10 @@ function additem {
 
 counter=0
 
+#1205
+   add "Race Drivin' (Cockpit, rev 5).mra" "_Race Drivin'"
+   add "Buggy Boy Junior.mra" "_Buggy Boy Junior"
+
 #1117
    add "NK_Ghouls'n'Ghosts.mgl" "_Ghouls'n'Ghosts"
 
