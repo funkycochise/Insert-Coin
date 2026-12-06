@@ -71,6 +71,7 @@ igspgm2=_IGS_PGM 2
 irem=_Irem
 irem62=_Irem M62
 irem72=_Irem M72
+irem84=_Irem M84
 irem90=_Irem M90
 irem92=_Irem M92
 irem92t=_Irem M92t
