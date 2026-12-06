@@ -48,7 +48,8 @@ fi
 ./folders/igspgm2.sh
 ./folders/irem.sh 
 ./folders/irem62.sh 
-./folders/irem72.sh 
+./folders/irem72.sh
+./folders/irem84.sh 
 ./folders/irem90.sh 
 ./folders/irem92.sh 
 ./folders/irem92t.sh 
