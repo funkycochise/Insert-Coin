@@ -65,6 +65,7 @@ function additem {
 counter=0
 
 #1206
+   additem "$cavecv1k"
    additem "$irem84"
 
 #1205
@@ -203,7 +204,7 @@ counter=0
    additem "$namco_sysfl"
 
 #0923
-   additem "$cavecv1k"
+#   additem "$cavecv1k"
 
 #0921
    additem "$fuuki" 
