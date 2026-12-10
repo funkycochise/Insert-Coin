@@ -25,6 +25,7 @@ DEFAULT_CONFIG = {
         "horizontal": "1",
         "newest": "1",
         "puzzle": "1",
+        "racing": "1",
         "sport": "1",
         "stg_h": "1",
         "stg_v": "1",

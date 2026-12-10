@@ -186,7 +186,7 @@ if ! check_network; then
     echo "Erreur : pas de connexion Internet. Verifiez le cable ou le Wi-Fi, puis relancez."
     exit 1
 else
-    echo -e "${BLUE}${CHECK}${NC} Internet Connection OK"
+    echo -e "${GREEN}${CHECK}${NC} Internet Connection OK"
 fi
 
 #clean of existing folders

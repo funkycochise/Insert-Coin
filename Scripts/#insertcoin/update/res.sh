@@ -32,7 +32,7 @@ function crc32zip {
    gzip -c "$1" | tail -c8 | od -An -tx4 -N4 | tr -d ' ' | tr a-f A-F
 }
 
-dot_max=112
+dot_max=113
 dot_n=0
 function dot {
     echo -n -e "${BLUE}█"
@@ -2394,6 +2394,14 @@ function process {
             delalt "_Buggy Boy Junior"
             ;;
 
+            "Flower")
+            dl "Flower.zip" "Flower"
+            debug "Flower"
+            delmra "Flower (Jap).mra"
+            delrbf "Flower.rbf"
+            delalt "_Flower"
+            ;;
+
             *)
             echo "Unknown process: $1"
             ;;
@@ -2537,6 +2545,7 @@ process "Cojag"
 #process "TX1"
 process "BuggyBoyJr"
 process "RaceDrivin"
+process "Flower"
 
 # Attendre la fin de tous les téléchargements, puis supprimer en une passe
 echo -ne "${NC}"; [ "$dot_n" -ne 0 ] && echo

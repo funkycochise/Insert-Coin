@@ -166,6 +166,10 @@ if [ "$show_genre" == "1" ]; then
       add_folder "$genre_vsf"
    fi
 
+   if [ "$racing" == "1" ] && [ "$show_genre" == "1" ] && [ "$genre" == "RAC" ]; then
+      add_folder "$genre_racing"
+   fi
+
    if [ "$stg_h" == "1" ] && [ "$show_genre" == "1" ] && [ "$orientation" == "H" ] && [ "$genre" == "STG" ]; then
       add_folder "$genre_stg_h"
    fi
@@ -314,6 +318,10 @@ if [ "$show_genre" == "1" ]; then
    if [ "$vsf" == "1" ] && [ "$show_genre" == "1" ] && [ "$genre" == "VSF" ]; then
       add_folder "$genre_vsf"
    fi
+   if [ "$racing" == "1" ] && [ "$show_genre" == "1" ] && [ "$genre" == "RAC" ]; then
+      add_folder "$genre_racing"
+   fi
+
    if [ "$stg_h" == "1" ] && [ "$show_genre" == "1" ] && [ "$orientation" == "H" ] && [ "$genre" == "STG" ]; then
       add_folder "$genre_stg_h"
    fi
@@ -448,6 +456,8 @@ if [ "$show_genre" == "1" ]; then
       add_genre $genre_rng_h
    elif [ "$rng_v" == "1" ] && [ "$orientation" == "V" ] && [ "$genre" == "RNG" ]; then
       add_genre $genre_rng_v
+   elif [ "$racing" == "1" ] && [ "$genre" == "RAC" ]; then
+      add_genre $genre_racing
    fi
 fi
 

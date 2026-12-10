@@ -64,6 +64,9 @@ function additem {
 
 counter=0
 
+#1210
+   add "Flower (Jap).mra" "_Flower"
+
 #1206
    additem "$cavecv1k"
    additem "$irem84"
