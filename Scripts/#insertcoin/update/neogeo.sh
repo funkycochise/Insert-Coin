@@ -1,5 +1,5 @@
  # !/bin/bash
-source /media/fat/Scripts/#insertcoin/folders/functions.sh
+source /media/fat/Scripts/#insertcoin/folders/setup.sh
 
 TEMP=/media/fat/Scripts/temp
 SD=/media/fat
@@ -57,16 +57,33 @@ else
 fi
 }
 
-
 function neo {
 
     #echo "des_mame $des_mame"
 
     FILE=$des_mame/$1
-    FILENEO=$NEOGEO/$1 
+    FILENEO=$NEOGEO/$1
+    MD5=$2
 
     if [ "$verbose" == "1" ]; then
        echo "retrieving $FILENEO"
+    fi
+
+    #si un md5 est fourni et que le fichier local est different, on le remplace
+    if [ -n "$MD5" ] && test -f "$FILENEO"; then
+       if [ "$(md5sum "$FILENEO" | cut -d' ' -f1)" != "$MD5" ]; then
+          rm -f "$TEMP/$1"
+          echo -n "updating $1"
+          wget -q -c -P $TEMP https://archive.org/download/mister-neogeo-pack/$1
+          if [ "$(md5sum "$TEMP/$1" 2>/dev/null | cut -d' ' -f1)" == "$MD5" ]; then
+             mv "$TEMP/$1" "$FILENEO"
+             touch "$FILENEO"
+             echo -e "\r${BLUE}${CHECK}${NC} $FILENEO (updated)                              "
+          else
+             rm -f "$TEMP/$1"
+             echo -e "\rmd5 mismatch for $1, local file kept                              "
+          fi
+       fi
     fi
 
     if ! test -f "$FILENEO"; then
@@ -272,7 +289,7 @@ neo "zupapa.zip"
 neo "turfmastscot.zip"
 neo "TTE_shinobi.zip"
 neo "TTE_goldenaxe.zip"
-neo "NK_ghouls.zip"
+neo "NK_ghouls.zip" "e25c9d5a8f776706ea1c6739275bf295"
 
 xml
 
