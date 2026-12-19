@@ -32,7 +32,7 @@ function crc32zip {
    gzip -c "$1" | tail -c8 | od -An -tx4 -N4 | tr -d ' ' | tr a-f A-F
 }
 
-dot_max=113
+dot_max=114
 dot_n=0
 function dot {
     echo -n -e "${BLUE}█"
@@ -2402,6 +2402,15 @@ function process {
             delalt "_Flower"
             ;;
 
+            "CinematronicsColor")
+            dl "CinematronicsColor.zip" "CinematronicsColor"
+            debug "CinematronicsColor"
+            delmra "Boxing Bugs.mra"
+            delrbf "CineColor_*.rbf"
+            delalt "_Boxing Bugs"
+            #delalt "_War of the Worlds"
+            ;;
+
             *)
             echo "Unknown process: $1"
             ;;
@@ -2546,6 +2555,7 @@ process "Cojag"
 process "BuggyBoyJr"
 process "RaceDrivin"
 process "Flower"
+process "CinematronicsColor"
 
 # Attendre la fin de tous les téléchargements, puis supprimer en une passe
 echo -ne "${NC}"; [ "$dot_n" -ne 0 ] && echo

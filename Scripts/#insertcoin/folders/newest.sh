@@ -64,6 +64,13 @@ function additem {
 
 counter=0
 
+#1219
+   add "Space Duel (Rev 2).mra" "_Space Duel"
+   add "Boxing Bugs.mra" "_Boxing Bugs"
+
+#1216
+#   additem "$atomiswave"
+
 #1210
    add "Flower (Jap).mra" "_Flower"
 
