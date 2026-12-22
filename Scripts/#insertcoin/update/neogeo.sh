@@ -289,7 +289,7 @@ neo "zupapa.zip"
 neo "turfmastscot.zip"
 neo "TTE_shinobi.zip"
 neo "TTE_goldenaxe.zip"
-neo "NK_ghouls.zip" "e25c9d5a8f776706ea1c6739275bf295"
+neo "NK_ghouls.zip" "769da108094596a9888ad02f5eeb8bee"
 
 xml
 
