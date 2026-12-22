@@ -31,21 +31,10 @@ if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "jtargus_*" ! -
 fi
 find $CORE -maxdepth 1 -type f -name "jtargus_*" ! -name "jtargus_20260502.rbf" -delete
 
-debug "NaughtyBoy"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "NaughtyBoy_*" ! -name "NaughtyBoy_20250714.rbf"
+debug "Starforce"
+if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Starforce_*" ! -name "Starforce_20260418.rbf"
 fi
-find $CORE -maxdepth 1 -type f -name "NaughtyBoy_*" ! -name "NaughtyBoy_20250714.rbf" -delete
-
-# Psikyo : le process "Psikyo" de res.sh n'a pas de delrbf
-debug "Psikyo"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Psikyo_*" ! -name "Psikyo_20260914.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "Psikyo_*" ! -name "Psikyo_20260914.rbf" -delete
-
-debug "StarForce"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "StarForce_*" ! -name "Starforce_20260418.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "StarForce_*" ! -name "Starforce_20260418.rbf" -delete
+find $CORE -maxdepth 1 -type f -name "Starforce_*" ! -name "Starforce_20260418.rbf" -delete
 
 debug "Tempest"
 if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Tempest_*" ! -name "Tempest_20260720.rbf"
@@ -62,37 +51,10 @@ if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "MajorHavoc_*" 
 fi
 find $CORE -maxdepth 1 -type f -name "MajorHavoc_*" ! -name "MajorHavoc_20260730.rbf" -delete
 
-
-debug "Klax"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Klax_*" ! -name "Klax_20260811.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "Klax_*" ! -name "Klax_20260811.rbf" -delete
-
-# Toobin : le process "CowBoys" de res.sh n'a pas de delrbf pour Toobin
-debug "Toobin"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Toobin_*" ! -name "Toobin_20260813.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "Toobin_*" ! -name "Toobin_20260813.rbf" -delete
-
-debug "Volfied"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Volfied_*" ! -name "Volfied_20260806.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "Volfied_*" ! -name "Volfied_20260806.rbf" -delete
-
-debug "Rbisland"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Rbisland_*" ! -name "Rbisland_20260813.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "Rbisland_*" ! -name "Rbisland_20260813.rbf" -delete
-
 # NARC : res.sh ne supprime que Arcade-NARC-v9.rbf
 debug "Arcade-NARC"
 if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "Arcade-NARC-*" ! -name "Arcade-NARC-v9.rbf"
 fi
 find $CORE -maxdepth 1 -type f -name "Arcade-NARC-*" ! -name "Arcade-NARC-v9.rbf" -delete
-
-debug "ChampionBaseball"
-if [ "$debug" -eq 1 ]; then find $CORE -maxdepth 1 -type f -name "ChampionBaseball_*" ! -name "ChampionBaseball_20260901.rbf"
-fi
-find $CORE -maxdepth 1 -type f -name "ChampionBaseball_*" ! -name "ChampionBaseball_20260901.rbf" -delete
 
 echo -e "${GREEN}${CHECK}${NC} Completed"

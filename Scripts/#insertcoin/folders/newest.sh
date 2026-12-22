@@ -64,6 +64,9 @@ function additem {
 
 counter=0
 
+#1222
+   additem "$cavecv1k"
+
 #1219
    add "Space Duel (Rev 2).mra" "_Space Duel"
    add "Boxing Bugs.mra" "_Boxing Bugs"
@@ -75,7 +78,7 @@ counter=0
    add "Flower (Jap).mra" "_Flower"
 
 #1206
-   additem "$cavecv1k"
+#   additem "$cavecv1k"
    additem "$irem84"
 
 #1205

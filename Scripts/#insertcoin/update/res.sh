@@ -32,7 +32,7 @@ function crc32zip {
    gzip -c "$1" | tail -c8 | od -An -tx4 -N4 | tr -d ' ' | tr a-f A-F
 }
 
-dot_max=114
+dot_max=115
 dot_n=0
 function dot {
     echo -n -e "${BLUE}█"
@@ -1240,15 +1240,20 @@ function process {
             delmra "DoDonPachi Dai-Fukkatsu*.mra"
             delmra "DoDonPachi SaiDaiOuJou*.mra"
             delmra "Espgaluda II*.mra"
+            delmra "Flying shark (Slop*.mra"
             delmra "Ibara*.mra"
             delmra "Muchi Muchi Pork*.mra"
             delmra "Mushihime-Sama*.mra"
             delmra "Pink Sweets*.mra"
             delmra "Puzzle! Mushihime-Tama*.mra"
+            delrbf "ikacore_CV1k_*.rbf"
+            delalt "_Akai Katana"
+            delalt "_Deathsmiles"
             delalt "_DoDonPachi Dai-Fukkatsu"
             delalt "_DoDonPachi SaiDaiOuJou"
             delalt "_Espgaluda II"
             delalt "_Ibara"
+            delalt "_Muchi Muchi Pork!"
             delalt "_Mushihime-Sama"
             delalt "_Mushihime-Sama Futari"
             delalt "_Pink Sweets Ibara Sorekara"
