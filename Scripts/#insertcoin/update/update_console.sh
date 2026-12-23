@@ -1,7 +1,9 @@
 #!/bin/bash
-source /media/fat/Scripts/#insertcoin/folders/functions.sh
+source /media/fat/Scripts/#insertcoin/folders/setup.sh
 
 loadsetup
+neogeocore=$(ini_get "$ini" neogeo)
+mkdir -p /media/fat/Scripts/temp
 
 function installPSX {
   curl /media/fat/Scripts/temp https://raw.githubusercontent.com/funkycochise/Insert-Coin_Res/main/PSX.zip -O -k -s --output /media/fat/Scripts/temp/PSX.zip
@@ -42,6 +44,7 @@ function installPSX {
 }
 
 function installS32X {
+  cd /media/fat/Scripts/temp || return
   curl /media/fat/Scripts/temp https://raw.githubusercontent.com/funkycochise/Insert-Coin_Res/main/S32X.zip -O -k -s --output /media/fat/Scripts/temp/S32X.zip
   if [ -f "/media/fat/Scripts/temp/S32X.zip" ];
   then
@@ -127,6 +130,7 @@ function installSaturn {
 }
 
 function installSGB {
+  cd /media/fat/Scripts/temp || return
   curl /media/fat/Scripts/temp https://raw.githubusercontent.com/funkycochise/Insert-Coin_Res/main/SGB.zip -O -k -s --output /media/fat/Scripts/temp/SGB.zip
   if [ -f "/media/fat/Scripts/temp/SGB.zip" ];
   then
@@ -152,6 +156,7 @@ function installSGB {
 }
 
 function installNeoGeo {
+  cd /media/fat/Scripts/temp || return
   curl /media/fat/Scripts/temp https://raw.githubusercontent.com/funkycochise/Insert-Coin_Res/main/NeoGeo.zip -O -k -s --output /media/fat/Scripts/temp/NeoGeo.zip
   if [ -f "/media/fat/Scripts/temp/NeoGeo.zip" ];
   then
@@ -166,7 +171,7 @@ function installNeoGeo {
       touch $CONSOLE/$target >/dev/null
       #remove other core for the system
       #echo "find for Neogeo"
-      find $CONSOLE -maxdepth 1 -type f -name "NeoGeo*" ! -name "$target" -delete
+      find $CONSOLE -maxdepth 1 -type f -name "NeoGeo_*" ! -name "$target" -delete
       echo -e "${BLUE}${CHECK}${NC} Neogeo"
       #clean any file left
       if test -f "./$f"; then
@@ -177,6 +182,7 @@ function installNeoGeo {
 }
 
 function installN64 {
+  cd /media/fat/Scripts/temp || return
   GAMES=/media/fat/games/N64
   CONSOLE=/media/fat/_Console
   curl /media/fat/Scripts/temp https://raw.githubusercontent.com/funkycochise/Insert-Coin_Res/main/N64.zip -O -k -s --output /media/fat/Scripts/temp/N64.zip
@@ -606,7 +612,7 @@ fi
 if [ "$sgb" == "1" ]; then
   installSGB
 fi
-if [ "$neogeo" == "1" ]; then
+if [ "$neogeocore" == "1" ]; then
   installNeoGeo
 fi
 if [ "$n64" == "1" ]; then
