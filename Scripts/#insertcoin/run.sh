@@ -206,6 +206,10 @@ fi
 if test -f "./update/install_local.sh"; then
    ./update/install_local.sh "$targetfolder"
 fi
+if test -f "./update/pinedra_mgl.sh"; then
+   ./update/pinedra_mgl.sh "$targetfolder"
+fi
+
 if [ "$mame_rom" == "1" ]; then
    ./update/mame.sh
    ./update/mame_cv1k.sh
