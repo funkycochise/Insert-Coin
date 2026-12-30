@@ -65,7 +65,10 @@ function additem {
 counter=0
 
 #1222
+   additem "$taitoz"
+   additem "$atomiswave"
    additem "$cavecv1k"
+
 
 #1219
    add "Space Duel (Rev 2).mra" "_Space Duel"

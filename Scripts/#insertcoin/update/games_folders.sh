@@ -22,15 +22,19 @@ function dl {
       return
    fi
 
+   if ! mkdir -p "$des_games/$dir"; then
+      echo "Error: cannot create $des_games/$dir"
+      return 1
+   fi
+
    echo -n "downloading $dir/$file"
-   wget -q -c -O "$tmp" "$ia/$dir/$file"
-   if [ -s "$tmp" ]; then
-      mkdir -p "$des_games/$dir"
-      mv "$tmp" "$dest"
+   if wget -q -c -O "$tmp" "$ia/$file" && [ -s "$tmp" ] && mv "$tmp" "$dest"; then
       echo -e "\r${BLUE}${CHECK}${NC} $dir/$file                    "
    else
-      rm -f "$tmp"
+      # empty file is removed, partial file is kept to resume
+      [ -s "$tmp" ] || rm -f "$tmp"
       echo -e ": Error when downloading $dir/$file                  "
+      return 1
    fi
 }
 
@@ -40,7 +44,6 @@ dl "polystar" "polystar_full.bin"
 dl "polystar" "polystar_full.cue"
 
 dl "kinst" "kinst.img"
-
 dl "kinst2" "kinst2.img"
 
 echo -e "${GREEN}${CHECK}${NC} Completed"

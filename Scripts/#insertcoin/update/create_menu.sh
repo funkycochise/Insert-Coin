@@ -21,6 +21,7 @@ fi
 ./folders/atari_sys1.sh
 ./folders/atari_sys2.sh
 ./folders/atlus.sh
+./folders/atomiswave.sh
 ./folders/bagman.sh
 ./folders/bally-midway.sh
 ./folders/banpresto.sh 
@@ -138,7 +139,8 @@ fi
 ./folders/taitof3.sh 
 ./folders/taitognet.sh
 ./folders/taitosj.sh 
-./folders/taitox.sh 
+./folders/taitox.sh
+./folders/taitoz.sh 
 ./folders/tatsumi.sh 
 ./folders/technos.sh 
 ./folders/technosoft.sh 
