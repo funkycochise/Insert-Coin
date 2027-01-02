@@ -64,6 +64,11 @@ function additem {
 
 counter=0
 
+#0102
+   additem "$taitognet"
+   additem "$zn1"
+   additem "$zn2"
+
 #1222
    additem "$taitoz"
    additem "$atomiswave"
@@ -107,7 +112,7 @@ counter=0
    additem "$ataricojag" 
 
 #1110
-   additem "$taitognet"
+#   additem "$taitognet"
    add "Beyond Kung-Fu (FF, Irem, 1987) (location test).mra" "_Beyond Kung-Fu"
 
 #1109
@@ -272,8 +277,8 @@ counter=0
 
 #0831
    add "Escape Kids.mra" "_Escape Kids"
-   additem "$zn1capcom"
-   additem "$zn2capcom"
+   #additem "$zn1capcom"
+   #additem "$zn2capcom"
 
    add "Escape from the Planet of the Robot Monsters (set 1).mra" "_Escape from the Planet of the Robot Monsters"
 
@@ -313,7 +318,7 @@ counter=0
    add "Street Fighter - The Movie (v1.12).mra" "_Street Fighter - The Movie"
    additem "$segasys32"
    additem "$segag80"
-   additem "$zn1taito"
+   #additem "$zn1taito"
    add "Twin Hawk (World).mra" "_Twin Hawk"
 
 #0812
@@ -388,7 +393,7 @@ counter=0
    add "SuperOffRoad.mra" "_SuperOffRoad"
 
 #0718
-   additem "$zn1"
+   #additem "$zn1"
 
 
 #0717

@@ -156,10 +156,12 @@ fi
 ./folders/visco.sh 
 ./folders/vs.sh 
 ./folders/williams.sh
-./folders/zn1namco.sh 
-./folders/zn1taito.sh
-./folders/zn1capcom.sh 
-./folders/zn2capcom.sh 
+#./folders/zn1namco.sh 
+#./folders/zn1taito.sh
+#./folders/zn1capcom.sh 
+#./folders/zn2capcom.sh
+./folders/zn1.sh
+./folders/zn2.sh 
 if [ "$newest" == "1" ]; then
   ./folders/newest.sh 
 fi

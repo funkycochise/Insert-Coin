@@ -180,6 +180,7 @@ visco=_Visco
 vs=_Nintendo Vs.
 williams=_Williams
 zn1=_ZN1
+zn2=_ZN2
 zn1namco=_ZN1-Namco
 zn1taito=_ZN1-Taito
 zn1capcom=_ZN1-Capcom
