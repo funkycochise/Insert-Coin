@@ -68,6 +68,7 @@ counter=0
    additem "$taitognet"
    additem "$zn1"
    additem "$zn2"
+   additem "$cinematronics"
 
 #1222
    additem "$taitoz"
